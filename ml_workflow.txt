@@ -1,0 +1,23 @@
+1. Data Collection
+Data collection is the first step in any machine learning project. In this challenge, the dataset was already given in tabular form, which makes the process simple and reliable. In real projects, data can come from files, APIs, databases, sensors, surveys, or web scraping. The quality of the collected data strongly affects the final model because machine learning systems learn patterns directly from examples.
+
+2. Data Cleaning
+Data cleaning means preparing the raw dataset so it can be used safely by a model. This can include removing duplicates, fixing missing values, correcting data types, and handling incorrect entries. Clean data improves model accuracy and helps avoid errors during training. In this assignment, the dataset is already clean, but the same step is important in real-world work.
+
+3. Feature Selection
+Feature selection is the process of choosing the input columns that help predict the target. For this dataset, Study_Hours, Attendance, and Assignments are the features because they are used to estimate Marks. Good features capture useful information and make the model simpler and more effective.
+
+4. Train-Test Split
+Train-test split separates data into two parts. The training set is used to teach the model, while the testing set is used to check how well the model works on unseen data. This step is important because a model should not only memorize the data; it should also generalize to new examples.
+
+5. Model Training
+Model training is the step where the algorithm learns from the training data. In this challenge, LinearRegression from Scikit-learn is used. The model learns a mathematical relationship between the features and the label. During training, the algorithm calculates coefficients and an intercept that best fit the training examples.
+
+6. Testing
+Testing means using the trained model on the testing dataset. This shows whether the model can make reasonable predictions on data it has not seen before. Testing is necessary because a model that performs well only on training data may fail in real life.
+
+7. Evaluation
+Evaluation measures how well the model performs. Common evaluation metrics for regression include Mean Absolute Error and R² Score. MAE tells how far predictions are from actual values on average. R² shows how much of the variation in the target variable is explained by the model. These values help judge whether the model is useful.
+
+8. Prediction
+Prediction is the final step of the workflow. After training and evaluation, the model is used to estimate outputs for new input data. In this challenge, new student records are passed into the model to predict marks. Predictions are the main business value of machine learning because they turn learned patterns into practical decisions.
